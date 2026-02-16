@@ -1,0 +1,44 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f7f7f7;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+  width: 300px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.contador {
+  margin-bottom: 25px;
+}
+
+.numero {
+  font-size: 40px;
+  margin: 10px 0;
+}
+
+.botoes button {
+  font-size: 20px;
+  width: 50px;
+  height: 40px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+.reset {
+  margin-top: 10px;
+  padding: 8px 15px;
+  cursor: pointer;
+}
